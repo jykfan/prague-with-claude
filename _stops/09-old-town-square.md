@@ -10,7 +10,7 @@ time: "30 min"
 built: "Square since the 12th century · Týn Church 14th–16th c."
 cost: "Square free · Týn Church small donation"
 summary: "The heart of Prague for nine centuries — Gothic spires, a reformer's memorial, and a pavement that remembers executions and revolutions."
-next_walk: "Walk across the square to the tall tower of the Old Town Hall in the south-west corner. The Astronomical Clock is on its south side — 1 minute."
+next_walk: "In season (28 Nov – 6 Jan), step into the Christmas market that fills the square around you — the next page is a short guide to it. Otherwise, walk to the tall tower of the Old Town Hall in the south-west corner; the Astronomical Clock is on its south side."
 ---
 
 ## A market that became a forum

@@ -100,3 +100,8 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px 48px; }
 .notice[hidden] { display: none; }
 .notice strong { display: block; font-family: Fraunces, Georgia, serif; font-size: 1.05rem; }
 .notice span { font-size: .9rem; }
+.pin-seasonal { background: #2f7a4a; font-size: 13px; }
+.stop-card-seasonal { border-color: #2f7a4a; border-width: 1.5px; }
+.stop-card-seasonal .num { background: #2f7a4a; color: #fff; }
+.stop-card-seasonal .kicker { margin: 0 0 2px; font-size: .68rem; color: #2f7a4a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stop-card-seasonal .kicker { color: #6fc28f; } }

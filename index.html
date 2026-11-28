@@ -3,13 +3,14 @@ title: Prague on Foot
 ---
 {% assign stops = site.stops | sort: "order" %}
 {% assign main = stops | where_exp: "s", "s.detour != true" %}
+{% assign numbered = main | where_exp: "s", "s.seasonal != true" %}
 {% assign detours = stops | where: "detour", true %}
 <section class="hero">
   <p class="kicker">Self-guided walking tour · Prague 1</p>
   <h1>From St. Wenceslas to the National Theatre</h1>
   <p>Start under the bronze saint at the top of Wenceslas Square, then walk down through the New Town, across the Old Town and the Jewish Quarter, over Charles Bridge into the Lesser Town, south along Kampa Island and back across the Vltava. Each stop has a short read on its history and what to look for.</p>
   <ul class="stats">
-    <li><strong>{{ main | size }}</strong><span>stops + {{ detours | size }} detours</span></li>
+    <li><strong>{{ numbered | size }}</strong><span>stops + {{ detours | size }} detours</span></li>
     <li><strong>≈ 6 km</strong><span>walking</span></li>
     <li><strong>4–7 h</strong><span>with visits</span></li>
   </ul>
@@ -38,9 +39,9 @@ title: Prague on Foot
     <ol class="stop-list">
     {% assign current_leg = s.leg %}
   {% endif %}
-  <li><a class="stop-card{% if s.detour %} stop-card-detour{% endif %}" href="{{ s.url | relative_url }}">
-    <span class="num">{% if s.detour %}{{ s.label }}{% else %}{{ s.order }}{% endif %}</span>
-    <span>{% if s.detour %}<p class="kicker">Optional detour</p>{% endif %}<h3>{{ s.title }}</h3><p>{{ s.summary }}</p>{% if s.time %}<p class="meta">{{ s.time }}{% if s.cost %} · {{ s.cost }}{% endif %}</p>{% endif %}</span>
+  <li><a class="stop-card{% if s.detour %} stop-card-detour{% endif %}{% if s.seasonal %} stop-card-seasonal{% endif %}" href="{{ s.url | relative_url }}">
+    <span class="num">{% if s.label %}{{ s.label }}{% else %}{{ s.order }}{% endif %}</span>
+    <span>{% if s.detour %}<p class="kicker">Optional detour</p>{% elsif s.seasonal %}<p class="kicker">Seasonal stop · until 6 Jan</p>{% endif %}<h3>{{ s.title }}</h3><p>{{ s.summary }}</p>{% if s.time %}<p class="meta">{{ s.time }}{% if s.cost %} · {{ s.cost }}{% endif %}</p>{% endif %}</span>
   </a></li>
   {% if forloop.last %}</ol>{% endif %}
 {% endfor %}

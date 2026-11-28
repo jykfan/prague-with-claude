@@ -19,14 +19,14 @@
   stops.forEach(function (s) {
     var active = cur === s.n;
     var icon = L.divIcon({
-      className: 'pin' + (active ? ' pin-active' : '') + (s.detour ? ' pin-detour' : ''),
+      className: 'pin' + (active ? ' pin-active' : '') + (s.detour ? ' pin-detour' : '') + (s.seasonal ? ' pin-seasonal' : ''),
       html: '<span>' + s.label + '</span>',
       iconSize: active ? [34, 34] : [26, 26],
       iconAnchor: active ? [17, 17] : [13, 13]
     });
     L.marker([s.lat, s.lng], { icon: icon, zIndexOffset: active ? 1000 : 0 })
       .addTo(map)
-      .bindPopup('<a href="' + s.url + '"><strong>' + (s.detour ? 'Detour: ' : s.n + '. ') + s.title + '</strong></a>');
+      .bindPopup('<a href="' + s.url + '"><strong>' + (s.detour ? 'Detour: ' : s.seasonal ? '★ ' : s.n + '. ') + s.title + '</strong></a>');
   });
 
   if (cur) {
