@@ -8,20 +8,25 @@
     attribution: '&copy; OpenStreetMap contributors'
   }).addTo(map);
 
-  var line = stops.map(function (s) { return [s.lat, s.lng]; });
+  var main = stops.filter(function (s) { return !s.detour; });
+  var line = main.map(function (s) { return [s.lat, s.lng]; });
   L.polyline(line, { color: '#b5442a', weight: 4, opacity: 0.75, dashArray: '6 8' }).addTo(map);
+  stops.filter(function (s) { return s.detour; }).forEach(function (d) {
+    var from = main.filter(function (s) { return s.n === Math.floor(d.n); })[0];
+    if (from) L.polyline([[from.lat, from.lng], [d.lat, d.lng]], { color: '#a7782b', weight: 3, opacity: 0.85, dashArray: '2 6' }).addTo(map);
+  });
 
   stops.forEach(function (s) {
     var active = cur === s.n;
     var icon = L.divIcon({
-      className: 'pin' + (active ? ' pin-active' : ''),
-      html: '<span>' + s.n + '</span>',
+      className: 'pin' + (active ? ' pin-active' : '') + (s.detour ? ' pin-detour' : ''),
+      html: '<span>' + s.label + '</span>',
       iconSize: active ? [34, 34] : [26, 26],
       iconAnchor: active ? [17, 17] : [13, 13]
     });
     L.marker([s.lat, s.lng], { icon: icon, zIndexOffset: active ? 1000 : 0 })
       .addTo(map)
-      .bindPopup('<a href="' + s.url + '"><strong>' + s.n + '. ' + s.title + '</strong></a>');
+      .bindPopup('<a href="' + s.url + '"><strong>' + (s.detour ? 'Detour: ' : s.n + '. ') + s.title + '</strong></a>');
   });
 
   if (cur) {
