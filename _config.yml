@@ -1,0 +1,19 @@
+title: "Prague on Foot"
+description: "A self-guided walking tour from the statue of St. Wenceslas to the National Theatre — through the New Town, Old Town, Jewish Quarter, across Charles Bridge, into the Lesser Town and over Kampa Island."
+baseurl: "/vibe-orange"
+url: "https://jykfan.github.io"
+markdown: kramdown
+permalink: pretty
+
+collections:
+  stops:
+    output: true
+    permalink: /stops/:name/
+
+defaults:
+  - scope: { path: "", type: stops }
+    values: { layout: stop }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

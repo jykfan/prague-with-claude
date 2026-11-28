@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% assign stops = site.stops | sort: "order" %}
+{% assign total = stops | size %}
+{% for s in stops %}{% if s.order == page.order %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = idx | minus: 1 %}{% assign next_i = idx | plus: 1 %}
+<article class="stop">
+  <div class="stop-hero">
+    <p class="kicker">Stop {{ page.order }} of {{ total }}{% if page.district %} · {{ page.district }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.czech %}<p class="czech">{{ page.czech }}</p>{% endif %}
+    <p class="summary">{{ page.summary }}</p>
+    <ul class="facts">
+      {% if page.time %}<li><span>Time here</span>{{ page.time }}</li>{% endif %}
+      {% if page.built %}<li><span>Built</span>{{ page.built }}</li>{% endif %}
+      {% if page.cost %}<li><span>Entry</span>{{ page.cost }}</li>{% endif %}
+    </ul>
+    <div class="actions">
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination={{ page.lat }},{{ page.lng }}&travelmode=walking" target="_blank" rel="noopener">Walk here (Google Maps)</a>
+      <button class="btn btn-ghost" type="button" data-locate>Where am I?</button>
+    </div>
+  </div>
+  <div id="map" class="map map-small" aria-label="Map showing this stop"></div>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% if page.next_walk and next_i < total %}
+  <aside class="walk-next">
+    <h2>Walk to the next stop</h2>
+    <p>{{ page.next_walk }}</p>
+  </aside>
+  {% endif %}
+
+  <nav class="pager">
+    {% if idx > 0 %}{% assign p = stops[prev_i] %}<a class="pager-prev" href="{{ p.url | relative_url }}"><span>← Previous</span>{{ p.order }}. {{ p.title }}</a>{% else %}<span></span>{% endif %}
+    {% if next_i < total %}{% assign nx = stops[next_i] %}<a class="pager-next" href="{{ nx.url | relative_url }}"><span>Next →</span>{{ nx.order }}. {{ nx.title }}</a>{% else %}<a class="pager-next" href="{{ '/' | relative_url }}"><span>Finished →</span>Back to the overview</a>{% endif %}
+  </nav>
+</article>

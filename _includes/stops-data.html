@@ -1,0 +1,7 @@
+{% assign stops = site.stops | sort: "order" %}
+<script>
+window.TOUR_STOPS = [
+{% for s in stops %}  { n: {{ s.order }}, title: {{ s.title | jsonify }}, lat: {{ s.lat }}, lng: {{ s.lng }}, url: {{ s.url | relative_url | jsonify }} }{% unless forloop.last %},{% endunless %}
+{% endfor %}];
+window.TOUR_CURRENT = {% if page.collection == "stops" %}{{ page.order }}{% else %}null{% endif %};
+</script>

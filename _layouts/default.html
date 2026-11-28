@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html | strip_newlines }}">
+  <meta name="theme-color" content="#b5442a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">✦</span> {{ site.title }}</a>
+    <nav>
+      <a href="{{ '/' | relative_url }}#map">Map</a>
+      <a href="{{ '/' | relative_url }}#stops">Stops</a>
+      <a href="{{ '/tips/' | relative_url }}">Tips</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <p>A self-guided walk through Prague 1. Opening hours and prices change — check official sites before you go.</p>
+  </footer>
+  <script src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}"></script>
+  {% include stops-data.html %}
+  <script src="{{ '/assets/js/map.js' | relative_url }}"></script>
+</body>
+</html>

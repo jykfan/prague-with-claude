@@ -1,0 +1,36 @@
+---
+title: Prague on Foot
+---
+{% assign stops = site.stops | sort: "order" %}
+<section class="hero">
+  <p class="kicker">Self-guided walking tour · Prague 1</p>
+  <h1>From St. Wenceslas to the National Theatre</h1>
+  <p>Start under the bronze saint at the top of Wenceslas Square, then walk down through the New Town, across the Old Town and the Jewish Quarter, over Charles Bridge into the Lesser Town, south along Kampa Island and back across the Vltava. Each stop has a short read on its history and what to look for.</p>
+  <ul class="stats">
+    <li><strong>{{ stops | size }}</strong><span>stops</span></li>
+    <li><strong>≈ 6 km</strong><span>walking</span></li>
+    <li><strong>4–7 h</strong><span>with visits</span></li>
+  </ul>
+  <div class="actions">
+    <a class="btn" href="{{ stops.first.url | relative_url }}">Start the tour →</a>
+    <button class="btn btn-ghost" type="button" data-locate>Where am I?</button>
+  </div>
+</section>
+
+<div id="map" class="map" aria-label="Map of the whole route"></div>
+
+<h2 class="section-title" id="stops">The stops</h2>
+{% assign current_leg = "" %}
+{% for s in stops %}
+  {% if s.leg != current_leg %}
+    {% unless forloop.first %}</ol>{% endunless %}
+    <p class="leg">{{ s.leg }}</p>
+    <ol class="stop-list">
+    {% assign current_leg = s.leg %}
+  {% endif %}
+  <li><a class="stop-card" href="{{ s.url | relative_url }}">
+    <span class="num">{{ s.order }}</span>
+    <span><h3>{{ s.title }}</h3><p>{{ s.summary }}</p>{% if s.time %}<p class="meta">{{ s.time }}{% if s.cost %} · {{ s.cost }}{% endif %}</p>{% endif %}</span>
+  </a></li>
+  {% if forloop.last %}</ol>{% endif %}
+{% endfor %}
