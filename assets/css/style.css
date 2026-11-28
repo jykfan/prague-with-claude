@@ -96,3 +96,7 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px 48px; }
 .detour h2 a { color: var(--ink); text-decoration: none; }
 .detour p { margin: 0 0 12px; }
 .detour .kicker { margin-bottom: 4px; }
+.notice { display: block; margin: 8px 0 0; padding: 12px 16px; border-radius: 14px; background: var(--accent); color: var(--accent-ink); text-decoration: none; }
+.notice[hidden] { display: none; }
+.notice strong { display: block; font-family: Fraunces, Georgia, serif; font-size: 1.05rem; }
+.notice span { font-size: .9rem; }

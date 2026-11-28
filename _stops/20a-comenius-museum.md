@@ -15,7 +15,7 @@ summary: "A short detour to the museum of John Amos Comenius, the exiled Czech b
 next_walk: "Walk back down to Malostranské náměstí, then down Mostecká towards the bridge. Just before the bridge towers, turn right on Lázeňská and continue to Velkopřevorské náměstí and the Lennon Wall — about 10 minutes."
 ---
 
-> **Optional detour.** From Malostranské náměstí (Stop 20), walk uphill on **Tomášská** street to **Valdštejnské náměstí**, then turn right onto **Valdštejnská**. The museum is at **No. 20** — about 5–10 minutes. Check current opening hours before you go: small museums like this often close on Mondays and over lunch.
+> **Optional detour.** Coming down from Prague Castle via the Old Castle Stairs, turn right at Klárov onto Valdštejnská and you will pass the museum. From Malostranské náměstí (Stop 20), walk uphill on **Tomášská** street to **Valdštejnské náměstí**, then turn right onto **Valdštejnská**. The museum is at **No. 20** — about 5–10 minutes. Check current opening hours before you go: small museums like this often close on Mondays and over lunch.
 
 ## Who was Comenius?
 

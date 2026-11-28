@@ -33,7 +33,7 @@
     var c = stops.filter(function (s) { return s.n === cur; })[0];
     map.setView([c.lat, c.lng], 17);
   } else {
-    map.fitBounds(L.latLngBounds(line), { padding: [24, 24] });
+    map.fitBounds(L.latLngBounds(stops.map(function (s) { return [s.lat, s.lng]; })), { padding: [24, 24] });
   }
 
   var me = null;
