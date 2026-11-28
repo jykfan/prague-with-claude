@@ -105,3 +105,10 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px 48px; }
 .stop-card-seasonal .num { background: #2f7a4a; color: #fff; }
 .stop-card-seasonal .kicker { margin: 0 0 2px; font-size: .68rem; color: #2f7a4a; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stop-card-seasonal .kicker { color: #6fc28f; } }
+.notice-alt { background: var(--soft); color: var(--ink); border: 1px solid var(--line); margin: 0 0 8px; }
+.notice-alt strong { color: var(--accent); }
+.swaps { list-style: none; padding: 0; margin: 0; }
+.swaps li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 0 0 10px; }
+.swaps h3 { margin: 0 0 4px; font-size: 1.1rem; }
+.swaps p { margin: 0 0 8px; color: var(--muted); font-size: .95rem; line-height: 1.55; }
+.swaps a { font-weight: 600; font-size: .9rem; }

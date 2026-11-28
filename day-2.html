@@ -1,0 +1,60 @@
+---
+title: "Day 2: Libraries, learning & Advent"
+permalink: /day-2/
+tour: day2
+summary: "A Sunday in Prague for people who love education and good stories: Strahov Library, the Comenius Museum, the Jewish Museum, two more arcades and the first Advent evening."
+---
+{% assign stops = site.day2 | sort: "order" %}
+<section class="hero">
+  <p class="kicker">Day 2 · Sunday 29 November 2026 · First Sunday of Advent</p>
+  <h1>Libraries, learning &amp; Advent</h1>
+  <p>Yesterday you followed kings and saints. Today follows <strong>learning</strong>: from a monastery library that survived an emperor's purge, to the exiled bishop who argued that every child deserves school, to the children of Terezín who kept drawing in secret classes. The day ends on the first Sunday of Advent, at a local Christmas market near home.</p>
+  <ul class="stats">
+    <li><strong>{{ stops | size }}</strong><span>stops</span></li>
+    <li><strong>≈ 4 km</strong><span>walking + trams</span></li>
+    <li><strong>9:00–dusk</strong><span>full day</span></li>
+  </ul>
+  <div class="actions">
+    <a class="btn" href="{{ stops.first.url | relative_url }}">Start Day 2 →</a>
+    <button class="btn btn-ghost" type="button" data-locate>Where am I?</button>
+  </div>
+</section>
+
+<div class="prose">
+  <blockquote><p><strong>Getting there from Praha 10:</strong> tram <strong>22</strong> runs straight to the first stop (<em>Pohořelec</em>) and back home again past the last one (<em>Náměstí Míru</em>). Opening hours below were checked on 28 November; confirm on the official sites before you go.</p></blockquote>
+</div>
+
+<div id="map" class="map" aria-label="Map of the Day 2 route"></div>
+
+<h2 class="section-title" id="stops">The plan</h2>
+<div class="prose">
+<table>
+  <tr><th>Time</th><th>Where</th><th>Hours</th></tr>
+  <tr><td>9:00</td><td>Strahov Library</td><td>Daily 9:00–17:00</td></tr>
+  <tr><td>~10:45</td><td>Comenius Museum (then lunch in Malá Strana)</td><td>Tue–Sun 10:00–17:00</td></tr>
+  <tr><td>~13:30</td><td>Jewish Museum: Pinkas Synagogue &amp; Terezín drawings</td><td>Sun–Fri 9:00–16:30 (closed Sat)</td></tr>
+  <tr><td>~16:30</td><td>Koruna &amp; Adria arcades</td><td>Passages open daily</td></tr>
+  <tr><td>Evening</td><td>Advent at Náměstí Míru</td><td>Festival from 13:00</td></tr>
+</table>
+</div>
+
+{% include stop-list.html stops=stops %}
+
+<h2 class="section-title" id="swaps">Swaps that fit what you liked</h2>
+<ul class="swaps">
+  <li>
+    <h3>Emmaus Monastery — the church with concrete sails</h3>
+    <p>If you liked the giant, never-finished Our Lady of the Snows: Emmaus (Na Slovanech) is another of Charles IV's foundations, built in 1347 for Benedictine monks who said Mass in Old Church Slavonic. It was hit by American bombers on 14 February 1945, reportedly mistaking Prague for Dresden. In the 1960s it got new towers: two curved concrete "sails" that cross like hands in prayer — one of the strangest church spires in Europe. In Praha 2, close to home. Opening hours not verified.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query={{ 'Emauzy klášter, Vyšehradská, Praha' | url_encode }}" target="_blank" rel="noopener">Open in Google Maps →</a>
+  </li>
+  <li>
+    <h3>Karlov church — the vault that was supposed to fall</h3>
+    <p>Charles IV founded this octagonal church in 1350 (dedicated to the Virgin Mary and Charlemagne). Its vast star-shaped vault, completed in the 1570s without a central pillar, was so daring that, as legend has it, everyone expected it to collapse when the scaffolding came down, and the builder fled in fear (some versions say he had made a pact with the devil). It's still standing. Praha 2, near the Congress Centre. Opening hours not verified.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query={{ 'Kostel Nanebevzetí Panny Marie a sv. Karla Velikého, Ke Karlovu, Praha' | url_encode }}" target="_blank" rel="noopener">Open in Google Maps →</a>
+  </li>
+  <li>
+    <h3>Advent concert at the National Theatre — 11:00</h3>
+    <p>Ryba's <em>Czech Christmas Mass</em> (<em>Česká mše vánoční</em>, "Hej, mistře!") and carols with the Kühn Children's Choir. Every Czech knows this piece. Its composer, <strong>Jakub Jan Ryba</strong>, was a village schoolteacher in Rožmitál, a tie-in for two education lovers. It clashes with the morning plan, so swap it in for Strahov.</p>
+    <a href="https://www.narodni-divadlo.cz/en/show/adventni-koncert-1520128" target="_blank" rel="noopener">Tickets →</a>
+  </li>
+</ul>

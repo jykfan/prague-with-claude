@@ -1,4 +1,5 @@
-{% assign stops = site.stops | sort: "order" %}
+{% assign coll = page.tour | default: page.collection | default: "stops" %}
+{% assign stops = site[coll] | sort: "order" %}
 <script>
 window.TOUR_STOPS = [
 {% for s in stops %}  { n: {{ s.order }}, label: {{ s.label | default: s.order | jsonify }}, detour: {% if s.detour %}true{% else %}false{% endif %}, seasonal: {% if s.seasonal %}true{% else %}false{% endif %}, title: {{ s.title | jsonify }}, lat: {{ s.lat }}, lng: {{ s.lng }}, url: {{ s.url | relative_url | jsonify }} }{% unless forloop.last %},{% endunless %}

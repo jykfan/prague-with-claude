@@ -30,18 +30,10 @@ title: Prague on Foot
 
 <div id="map" class="map" aria-label="Map of the whole route"></div>
 
+<a class="notice notice-alt" href="{{ '/day-2/' | relative_url }}">
+  <strong>Day 2: Libraries, learning & Advent →</strong>
+  <span>Strahov Library, the Comenius Museum, the Jewish Museum, two more arcades and an Advent evening at Náměstí Míru.</span>
+</a>
+
 <h2 class="section-title" id="stops">The stops</h2>
-{% assign current_leg = "" %}
-{% for s in stops %}
-  {% if s.leg != current_leg %}
-    {% unless forloop.first %}</ol>{% endunless %}
-    <p class="leg">{{ s.leg }}</p>
-    <ol class="stop-list">
-    {% assign current_leg = s.leg %}
-  {% endif %}
-  <li><a class="stop-card{% if s.detour %} stop-card-detour{% endif %}{% if s.seasonal %} stop-card-seasonal{% endif %}" href="{{ s.url | relative_url }}">
-    <span class="num">{% if s.label %}{{ s.label }}{% else %}{{ s.order }}{% endif %}</span>
-    <span>{% if s.detour %}<p class="kicker">Optional detour</p>{% elsif s.seasonal %}<p class="kicker">Seasonal stop · until 6 Jan</p>{% endif %}<h3>{{ s.title }}</h3><p>{{ s.summary }}</p>{% if s.time %}<p class="meta">{{ s.time }}{% if s.cost %} · {{ s.cost }}{% endif %}</p>{% endif %}</span>
-  </a></li>
-  {% if forloop.last %}</ol>{% endif %}
-{% endfor %}
+{% include stop-list.html stops=stops %}

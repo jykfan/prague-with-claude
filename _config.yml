@@ -9,9 +9,14 @@ collections:
   stops:
     output: true
     permalink: /stops/:name/
+  day2:
+    output: true
+    permalink: /day-2/:name/
 
 defaults:
   - scope: { path: "", type: stops }
+    values: { layout: stop }
+  - scope: { path: "", type: day2 }
     values: { layout: stop }
   - scope: { path: "" }
     values: { layout: default }
