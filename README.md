@@ -1,4 +1,4 @@
-# Prague on Foot
+# 2 Days in Prague with Claude
 
 A self-guided walking tour of Prague 1 — 24 stops from the statue of St. Wenceslas to the National Theatre, with a short historical write-up for each stop.
 

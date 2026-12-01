@@ -1,12 +1,12 @@
 ---
-title: Prague on Foot
+title: 2 Days in Prague with Claude
 ---
 {% assign d1 = site.stops | where_exp: "s", "s.detour != true" | where_exp: "s", "s.seasonal != true" %}
 <section class="hero">
-  <p class="kicker">A two-day self-guided guide to Prague</p>
-  <h1>Prague on Foot</h1>
-  <p>This guide is made for exploring Prague at your own pace, with your phone in your hand. It has two days of routes, a map and walking directions for each, and a short read at every stop on the history, the legends and the small details most people walk past.</p>
-  <p>It was first written for a late-November trip, so you'll find notes on the <strong>Christmas markets</strong> and <strong>Advent</strong>. Everything else works all year round.</p>
+  <p class="kicker">A two-day Prague guide, planned with an AI</p>
+  <h1>2 Days in Prague with Claude</h1>
+  <p>In late November 2026 we spent a long weekend in Prague. We planned it with <strong>Claude</strong>, Anthropic's AI assistant, as we went. We started with a screenshot of a map full of pins. Claude turned it into a walking tour with a page of history for every stop, then built and published this website. Over the next two days it kept adapting the plan as we walked.</p>
+  <p>Here are the two days we walked. You're welcome to follow them yourself.</p>
 </section>
 
 <div class="day-cards">
@@ -27,8 +27,18 @@ title: Prague on Foot
 </div>
 
 <div class="prose">
+  <h2>How we made it</h2>
+  <ol class="story">
+    <li><strong>A map becomes a tour.</strong> We sent Claude a screenshot of a map with about 50 pins across Prague 1 and asked for a self-guided walking tour starting at the statue of St. Wenceslas. Claude worked out the route from the pins and wrote a short history for each of the 24 stops. Then it built this site, with a map, walking directions and links to Google Maps, and published it.</li>
+    <li><strong>Changes on the walk.</strong> While we walked we kept asking for changes. Was the Comenius Museum nearby? Claude added it as a detour. We'd heard the castle might be open; Claude found that its <strong>free Open Day</strong>, with the presidential State Rooms open, was that very day, and added a castle detour. When we wanted the <strong>Christmas markets</strong>, Claude found they opened that same morning and added them too.</li>
+    <li><strong>A guide in our pocket.</strong> We sent photos as we went, and Claude explained them: a painted tomb in St. George's Basilica (the father of St. Wenceslas), a Baroque house sign of St. Hubert and the stag, and a restaurant's tongue-in-cheek history wall, translated from Czech. It also explained why every pub name starts with "U", and why a line of people was waiting outside a restaurant.</li>
+    <li><strong>A second day, made for us.</strong> We told Claude what we'd loved on Day 1: the Old Town, the Christmas market, the giant church that was meant to be even taller, and the Lucerna arcade. We also said we're both interested in education. Claude planned Day 2 around that. It checked the opening hours, noticed that the Jewish Museum had been closed on our Saturday, and built in the first Sunday of Advent.</li>
+    <li><strong>The practical bits.</strong> Claude also found us an English-language comedy show for the Saturday night, and suggested places tied to the 1968 Prague Spring. It also worked out how to get to the airport for a 6:50 am flight.</li>
+  </ol>
+
   <h2>Good to know</h2>
   <ul>
+    <li><strong>An AI wrote this guide.</strong> Claude checked opening hours and events against current sources. Most of the history was written from Claude's own knowledge and not checked against other sources, so treat dates and attributions as good but not guaranteed.</li>
     <li><strong>Opening hours change.</strong> The hours on these pages were checked in November 2026; confirm on the official sites before you go.</li>
     <li><strong>Plan the days around closures:</strong> the Jewish Museum is closed on Saturdays, and the Comenius Museum is closed on Mondays.</li>
     <li>See the <a href="{{ '/tips/' | relative_url }}">practical tips</a> for money, tickets, transport and safety.</li>
