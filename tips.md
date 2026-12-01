@@ -13,7 +13,7 @@ permalink: /tips/
 - **Go early for Charles Bridge.** Before 8 am it is quiet and the light over the castle is beautiful; by 11 am it is shoulder-to-shoulder.
 - **The Astronomical Clock** performs its procession of Apostles every hour on the hour, roughly 9 am–11 pm. Arrive a few minutes early to get a view.
 - **The Jewish Museum's sites close on Saturdays and on Jewish holidays.** If today is Saturday, admire the synagogues from outside and come back another day. The Old-New Synagogue is ticketed separately from the museum.
-- **28 November 2026 – 6 January 2027**: the Christmas markets fill Old Town Square and Wenceslas Square, usually daily 10:00–22:00. They are wonderful, but crowded. See the [Christmas Markets stop]({{ "/stops/09a-christmas-markets/" | relative_url }}).
+- **Late November to early January** (in 2026–27: 28 November – 6 January): the Christmas markets fill Old Town Square and Wenceslas Square, usually daily 10:00–22:00. They are wonderful, but crowded. See the [Christmas Markets stop]({{ "/stops/09a-christmas-markets/" | relative_url }}).
 
 ## Money and tickets
 

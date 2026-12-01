@@ -1,0 +1,40 @@
+---
+title: "Day 1: The classic walking tour"
+permalink: /day-1/
+tour: stops
+summary: "A self-guided walk across Prague's historic centre, from the statue of St. Wenceslas to the National Theatre, with a short history of every stop."
+---
+{% assign stops = site.stops | sort: "order" %}
+{% assign main = stops | where_exp: "s", "s.detour != true" %}
+{% assign numbered = main | where_exp: "s", "s.seasonal != true" %}
+{% assign detours = stops | where: "detour", true %}
+<section class="hero">
+  <p class="kicker">Day 1 · The classic walking tour</p>
+  <h1>From St. Wenceslas to the National Theatre</h1>
+  <p>The big walk through Prague's historic centre. It starts under the bronze saint at the top of <strong>Wenceslas Square</strong> and heads down through the New Town. From there it crosses the <strong>Old Town</strong> and the <strong>Jewish Quarter</strong>, then goes over <strong>Charles Bridge</strong> into the Lesser Town. The last stretch runs south along <strong>Kampa Island</strong> and back across the river to the National Theatre.</p>
+  <p>Every stop has a short read on its history, the legends and what to look for, plus walking directions to the next one. Optional detours go up to <strong>Prague Castle</strong> and to the <strong>Comenius Museum</strong>. A seasonal stop covers the <strong>Christmas markets</strong> (late November to early January).</p>
+  <ul class="stats">
+    <li><strong>{{ numbered | size }}</strong><span>stops + {{ detours | size }} detours</span></li>
+    <li><strong>≈ 6 km</strong><span>walking</span></li>
+    <li><strong>4–7 h</strong><span>with visits</span></li>
+  </ul>
+  <div class="actions">
+    <a class="btn" href="{{ stops.first.url | relative_url }}">Start Day 1 →</a>
+    <button class="btn btn-ghost" type="button" data-locate>Where am I?</button>
+  </div>
+</section>
+
+<div class="prose">
+  <blockquote><p><strong>How to use it:</strong> open the first stop on your phone and follow the <em>Next →</em> buttons. "Walk here" opens Google Maps walking directions, and "Where am I?" shows your position on the map. The Jewish Museum's synagogues are <strong>closed on Saturdays</strong>, so if your Day 1 is a Saturday, see them from outside and go in on Day 2.</p></blockquote>
+</div>
+
+<h2 class="section-title" id="map">The route</h2>
+<div id="map" class="map" aria-label="Map of the Day 1 route"></div>
+
+<h2 class="section-title" id="stops">The stops</h2>
+{% include stop-list.html stops=stops %}
+
+<a class="notice notice-alt" href="{{ '/day-2/' | relative_url }}">
+  <strong>Next: Day 2, a day of learning →</strong>
+  <span>Strahov Library, the Comenius Museum, the Jewish Museum, two more arcades and an Advent evening.</span>
+</a>

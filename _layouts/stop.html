@@ -2,7 +2,7 @@
 layout: default
 ---
 {% assign all = site[page.collection] | sort: "order" %}
-{% if page.collection == "day2" %}{% assign tour_home = "/day-2/" %}{% assign day_prefix = "Day 2 · " %}{% else %}{% assign tour_home = "/" %}{% assign day_prefix = "" %}{% endif %}
+{% if page.collection == "day2" %}{% assign tour_home = "/day-2/" %}{% assign day_prefix = "Day 2 · " %}{% else %}{% assign tour_home = "/day-1/" %}{% assign day_prefix = "Day 1 · " %}{% endif %}
 {% assign main = all | where_exp: "s", "s.detour != true" %}
 {% assign numbered = main | where_exp: "s", "s.seasonal != true" %}
 {% assign total = numbered | size %}

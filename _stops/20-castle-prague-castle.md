@@ -11,12 +11,12 @@ lng: 14.39950
 maps_query: "Prague Castle, Hradčanské náměstí, Praha"
 time: "2–3 h + 30 min walking"
 built: "Founded c. 880 · cathedral 1344–1929"
-cost: "Circuit ticketed · free on 28 Nov 2026"
+cost: "Circuit ticketed · free on Open Days"
 summary: "The seat of Bohemian kings, emperors and presidents for over a thousand years — climb up Nerudova, see St. Vitus Cathedral and the palace, and come down the Old Castle Stairs."
 next_walk: "Leave by the east gate past the Black Tower and walk down the Old Castle Stairs (Staré zámecké schody) to Klárov. Turn right onto Valdštejnská: the Comenius Museum (the next detour) is on your way, and the street leads back to Malostranské náměstí. From there, follow the directions to the Lennon Wall."
 ---
 
-> **Open Day — Saturday 28 November 2026.** Prague Castle is holding a free Open Day from **9:00 to 17:00 (last entry 16:30)**. The presidential **State Rooms**, normally closed to the public, are open: enter through the **Matthias Gate** from the First Courtyard. The route covers Plečnik's Column Hall, Rothmayer's Hall, the **Spanish Hall**, **Rudolf's Gallery**, the Throne Hall and the Habsburg and Mirror Salons. St. Vitus Cathedral, the Old Royal Palace, St. George's Basilica, Golden Lane and the current exhibitions are also free, and the **South Gardens** open specially. The day also opens the castle's Christmas programme. Expect queues and security checks, and **head up early enough to be in line well before 16:30.** ([official programme](https://www.hrad.cz/en/culture-at-the-castle/program/open-day-at-prague-castle-4-13897))
+> **Look out for an Open Day.** A few times a year Prague Castle holds a free Open Day (for example on 28 November 2026, 9:00–17:00, last entry 16:30). On those days the presidential **State Rooms**, normally closed to the public, are open: enter through the **Matthias Gate** from the First Courtyard. The route covers Plečnik's Column Hall, Rothmayer's Hall, the **Spanish Hall**, **Rudolf's Gallery**, the Throne Hall and the Habsburg and Mirror Salons. St. Vitus Cathedral, the Old Royal Palace, St. George's Basilica, Golden Lane and the current exhibitions are also free, and the **South Gardens** open specially. Expect queues and security checks on Open Days. On normal days the courtyards are free and the cathedral, palace, basilica and Golden Lane are on a paid circuit ticket. ([castle programme](https://www.hrad.cz/en/culture-at-the-castle/program/open-day-at-prague-castle-4-13897))
 
 ## Getting there
 
@@ -32,7 +32,7 @@ Around **880**, Prince **Bořivoj** of the Přemyslid dynasty founded a fortifie
 
 The main gate from Hradčany Square is guarded by **The Battling Titans**, copies of 18th-century sculptures by Ignaz Platzer. Sentries of the Castle Guard stand in front; the **changing of the guard** happens every hour, with the full ceremony and fanfare at **noon**. The Baroque **Matthias Gate** (1614), between the First and Second Courtyards, is one of the oldest Baroque structures in Prague. On the Open Day it is the entrance to the State Rooms.
 
-### The State Rooms (open today)
+### The State Rooms (Open Days only)
 
 These are the representative halls where the President receives state guests. The **Spanish Hall** and **Rudolf's Gallery** were built for **Emperor Rudolf II** (ruled 1576–1611) to hold his legendary collection of paintings, curiosities and scientific instruments. Rudolf made Prague the cultural capital of Europe and filled his court with astronomers like Tycho Brahe (buried at Stop 9) and Johannes Kepler, alchemists and artists. Most of his collection was looted by the Swedes in 1648 or sold off. In the 1920s the Slovene architect **Jože Plečnik** remodelled much of the castle for President **Tomáš Garrigue Masaryk**; his **Column Hall** is one of the highlights.
 
@@ -59,7 +59,7 @@ Behind its red Baroque façade is the oldest surviving church building in the ca
 
 A row of tiny, brightly painted cottages built into the castle wall in the late 16th century for the castle's guards and craftsmen. Legend makes them the homes of Rudolf II's alchemists. **Franz Kafka** wrote in the little blue house at **No. 22** in 1916–17, which his sister Ottla rented. At the end, **Daliborka** tower was a prison.
 
-### South Gardens (open specially today)
+### South Gardens
 
 Terraced gardens below the palace with the best panorama in Prague: the red roofs of Malá Strana, the dome of St. Nicholas (Stop 20) and the bridges you've crossed. A small obelisk marks the spot where the 1618 defenestration victims are said to have landed.
 

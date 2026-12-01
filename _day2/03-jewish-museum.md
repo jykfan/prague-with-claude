@@ -10,11 +10,11 @@ maps_query: "Pinkas Synagogue, Široká 3, Praha"
 time: "2–2.5 h"
 built: "Pinkas Synagogue 1535"
 cost: "Combined Jewish Museum ticket (Old-New Synagogue separate)"
-summary: "Inside the sites you saw only from outside on Saturday, and a story of education as resistance: the secret art classes for children in the Terezín ghetto."
+summary: "Inside the synagogues you passed on Day 1, and a story of education as resistance: the secret art classes for children in the Terezín ghetto."
 next_walk: "Walk south through the Old Town, past Old Town Square and its market, along Na Příkopě to the bottom of Wenceslas Square (Můstek) — about 15 minutes. Koruna Palace is on the corner on your right as you face up the square."
 ---
 
-> **Open today.** The Jewish Museum was closed yesterday because it was the Sabbath. It's open **Sunday–Friday**; winter hours (18 October – 31 December 2026) are **9:00–16:30**. One combined ticket covers the Pinkas, Maisel, Klausen and Spanish synagogues, the Ceremonial Hall and the Old Jewish Cemetery. The **Old-New Synagogue** needs a separate ticket. Start at the Pinkas Synagogue, and arrive by about 14:00 to see everything without rushing.
+> **Closed on Saturdays** (the Sabbath) and Jewish holidays, which is why this sits on Day 2: if Day 1 falls on a Saturday, you'll only have seen the outsides. It's open **Sunday–Friday**; winter hours (18 October – 31 December 2026) are **9:00–16:30**. One combined ticket covers the Pinkas, Maisel, Klausen and Spanish synagogues, the Ceremonial Hall and the Old Jewish Cemetery. The **Old-New Synagogue** needs a separate ticket. Start at the Pinkas Synagogue, and arrive by about 14:00 to see everything without rushing.
 
 For the history of the Jewish Town, Rabbi Loew and the cemetery, see the Day 1 pages on the [Spanish Synagogue]({{ '/stops/12-spanish-synagogue/' | relative_url }}), the [Old-New Synagogue]({{ '/stops/13-old-new-synagogue/' | relative_url }}) and the [cemetery]({{ '/stops/14-old-jewish-cemetery/' | relative_url }}). Today's focus is the story of teaching under the worst possible conditions.
 
@@ -36,9 +36,9 @@ Her teaching was not about producing pretty pictures. She believed drawing could
 
 In autumn 1944, before her own deportation to Auschwitz, she packed **about 4,500 drawings into two suitcases** and left them in the ghetto. She was murdered soon after arriving. The suitcases survived and were brought to Prague's Jewish community after the war. Each drawing is labelled with the child's name and, usually, their fate.
 
-### For two education lovers
+### Connecting the day
 
-Think back to Comenius this morning: drawing from the senses, learning as a way of becoming human, school as a "workshop of humanity". Friedl's classes were that idea under the harshest conditions imaginable. Many educators now study her methods in art therapy and in teaching children who have been through trauma.
+Think back to Comenius earlier in the day: drawing from the senses, learning as a way of becoming human, school as a "workshop of humanity". Friedl's classes were that idea under the harshest conditions imaginable. Many educators now study her methods in art therapy and in teaching children who have been through trauma.
 
 ### Look for, too
 

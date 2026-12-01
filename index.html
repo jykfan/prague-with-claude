@@ -1,39 +1,36 @@
 ---
 title: Prague on Foot
 ---
-{% assign stops = site.stops | sort: "order" %}
-{% assign main = stops | where_exp: "s", "s.detour != true" %}
-{% assign numbered = main | where_exp: "s", "s.seasonal != true" %}
-{% assign detours = stops | where: "detour", true %}
+{% assign d1 = site.stops | where_exp: "s", "s.detour != true" | where_exp: "s", "s.seasonal != true" %}
 <section class="hero">
-  <p class="kicker">Self-guided walking tour · Prague 1</p>
-  <h1>From St. Wenceslas to the National Theatre</h1>
-  <p>Start under the bronze saint at the top of Wenceslas Square, then walk down through the New Town, across the Old Town and the Jewish Quarter, over Charles Bridge into the Lesser Town, south along Kampa Island and back across the Vltava. Each stop has a short read on its history and what to look for.</p>
-  <ul class="stats">
-    <li><strong>{{ numbered | size }}</strong><span>stops + {{ detours | size }} detours</span></li>
-    <li><strong>≈ 6 km</strong><span>walking</span></li>
-    <li><strong>4–7 h</strong><span>with visits</span></li>
-  </ul>
-  <div class="actions">
-    <a class="btn" href="{{ stops.first.url | relative_url }}">Start the tour →</a>
-    <button class="btn btn-ghost" type="button" data-locate>Where am I?</button>
-  </div>
+  <p class="kicker">A two-day self-guided guide to Prague</p>
+  <h1>Prague on Foot</h1>
+  <p>This guide is made for exploring Prague at your own pace, with your phone in your hand. It has two days of routes, a map and walking directions for each, and a short read at every stop on the history, the legends and the small details most people walk past.</p>
+  <p>It was first written for a late-November trip, so you'll find notes on the <strong>Christmas markets</strong> and <strong>Advent</strong>. Everything else works all year round.</p>
 </section>
 
-<a class="notice" id="openday" hidden href="{{ '/stops/20-castle-prague-castle/' | relative_url }}">
-  <strong>Today: free Open Day at Prague Castle</strong>
-  <span>9:00–17:00, last entry 16:30, with the presidential State Rooms open. See the castle detour →</span>
-</a>
-<script>
-  (function () { var d = new Date(); if (d.getFullYear() === 2026 && d.getMonth() === 10 && d.getDate() === 28) document.getElementById('openday').hidden = false; })();
-</script>
+<div class="day-cards">
+  <a class="day-card" href="{{ '/day-1/' | relative_url }}">
+    <p class="kicker">Day 1 · Walking tour</p>
+    <h2>The classic walk</h2>
+    <p>The essential walk through the historic centre: Wenceslas Square, the Old Town and the Astronomical Clock, the Jewish Quarter, Charles Bridge, the Lesser Town and Kampa Island. Optional detours go up to Prague Castle and to the Comenius Museum.</p>
+    <p class="meta">{{ d1 | size }} stops · ≈ 6 km · 4–7 hours</p>
+    <span class="btn">Open Day 1 →</span>
+  </a>
+  <a class="day-card" href="{{ '/day-2/' | relative_url }}">
+    <p class="kicker">Day 2 · Learning</p>
+    <h2>Libraries, learning &amp; Advent</h2>
+    <p>A day for people who love education and good stories: Strahov's Baroque library and the museum of Comenius, "the father of modern education". The Jewish Museum tells of the secret art classes for children in Terezín. The day ends with two more arcades and an evening on Náměstí Míru.</p>
+    <p class="meta">{{ site.day2 | size }} stops · walking + tram · full day · best Tue–Fri or Sun</p>
+    <span class="btn">Open Day 2 →</span>
+  </a>
+</div>
 
-<div id="map" class="map" aria-label="Map of the whole route"></div>
-
-<a class="notice notice-alt" href="{{ '/day-2/' | relative_url }}">
-  <strong>Day 2: Libraries, learning & Advent →</strong>
-  <span>Strahov Library, the Comenius Museum, the Jewish Museum, two more arcades and an Advent evening at Náměstí Míru.</span>
-</a>
-
-<h2 class="section-title" id="stops">The stops</h2>
-{% include stop-list.html stops=stops %}
+<div class="prose">
+  <h2>Good to know</h2>
+  <ul>
+    <li><strong>Opening hours change.</strong> The hours on these pages were checked in November 2026; confirm on the official sites before you go.</li>
+    <li><strong>Plan the days around closures:</strong> the Jewish Museum is closed on Saturdays, and the Comenius Museum is closed on Mondays.</li>
+    <li>See the <a href="{{ '/tips/' | relative_url }}">practical tips</a> for money, tickets, transport and safety.</li>
+  </ul>
+</div>

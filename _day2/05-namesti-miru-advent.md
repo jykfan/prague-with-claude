@@ -2,7 +2,7 @@
 order: 5
 leg: "Late afternoon · Arcades & Advent"
 district: Vinohrady (Praha 2)
-title: "First Advent at Náměstí Míru"
+title: "Advent at Náměstí Míru"
 czech: "Advent na náměstí Míru · Kostel sv. Ludmily"
 lat: 50.07530
 lng: 14.43740
@@ -10,10 +10,10 @@ maps_query: "Náměstí Míru, Praha 2"
 time: "1 h +"
 built: "Church 1888–1892"
 cost: "Free"
-summary: "A neighbourhood Christmas market and tree lighting on the first Sunday of Advent, under the spires of a church to St. Ludmila — on your tram home."
+summary: "A neighbourhood Christmas market under the spires of a church to St. Ludmila, a calmer, more local end to the day. Outside Advent, it's still a lovely square for an evening drink."
 ---
 
-> **First Sunday of Advent.** Local listings say Prague 2 holds its traditional pre-Christmas festival here **from 13:00**, with the district's Christmas tree lit on the first Advent Sunday. The exact lighting time wasn't clear in the listings, so check Prague 2's event page or just come at dusk. Tram **22** stops right here and continues back to Praha 10.
+> **Best during Advent.** Prague 2 holds a traditional pre-Christmas festival here, and the district's Christmas tree is lit on the **first Sunday of Advent** (in 2026, 29 November, from 13:00). Check Prague 2's event page for this year's dates, or just come at dusk. Tram **22** stops right here.
 
 ## A neighbourhood square
 
@@ -21,9 +21,9 @@ summary: "A neighbourhood Christmas market and tree lighting on the first Sunday
 
 ## Church of St. Ludmila (1888–1892)
 
-The red-brick, twin-spired church dominating the square is by **Josef Mocker**, the architect who restored the Powder Tower and completed St. Vitus Cathedral. It's dedicated to **St. Ludmila**, so this is the third time you've met her in two days: on the St. Wenceslas statue, in her chapel at St. George's Basilica, and now here.
+The red-brick, twin-spired church dominating the square is by **Josef Mocker**, the architect who restored the Powder Tower and completed St. Vitus Cathedral. It's dedicated to **St. Ludmila**, so this is the third time you meet her on these walks: on the St. Wenceslas statue, in her chapel at St. George's Basilica, and now here.
 
-Look at the main portal: the relief of Christ with St. Wenceslas and St. Ludmila is by **Josef Václav Myslbek**, the sculptor of the St. Wenceslas statue where you started yesterday. In late November his statue's patron saints come full circle.
+Look at the main portal: the relief of Christ with St. Wenceslas and St. Ludmila is by **Josef Václav Myslbek**, the sculptor of the St. Wenceslas statue where Day 1 begins, so the two days come full circle.
 
 ## Also on the square
 
@@ -35,7 +35,7 @@ Look at the main portal: the relief of Christ with St. Wenceslas and St. Ludmila
 The first Advent Sunday begins the Czech Christmas countdown:
 
 - **Advent wreaths** (*adventní věnec*) with four candles, one lit each Sunday. Look for them at the stalls.
-- Next Saturday evening, **5 December**, is St. Nicholas's Eve. If you're still in Prague, watch for the trios of Mikuláš, an angel and a devil walking the streets.
-- Have a **svařák** or a cup of **medovina** and toast the end of Day 2. Then catch tram 22 home.
+- On the evening of **5 December**, St. Nicholas's Eve, watch for the trios of Mikuláš, an angel and a devil walking the streets.
+- Have a **svařák** or a cup of **medovina** and toast the end of Day 2.
 
 **Well done — two days, from kings and saints to teachers and children.**

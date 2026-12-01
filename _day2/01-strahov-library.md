@@ -34,7 +34,7 @@ Strahov's abbot answered by **building a library**. The grand **Philosophical Ha
 
 The regular ticket lets you look into both halls **from the doorway**; you don't walk through them. Bring a zoom lens or a phone that can zoom.
 
-## For education lovers
+## For anyone interested in education
 
 Notice what was considered "philosophy" in the 1780s: natural science, history, mathematics and astronomy all sit on these shelves. The hall is a snapshot of the moment when monastic learning was turning into modern university disciplines. Comenius, whose museum is next, had argued a century earlier that all this knowledge should be organised so that **any child** could learn it.
 

@@ -18,7 +18,7 @@ next_heading: "Lunch, then on to the Jewish Quarter"
 
 > **Open Tuesday–Sunday 10:00–17:00** according to the museum's official site (some older listings show a lunch break around 12:30–13:00). The address is Valdštejnská 20, a historic building with no step-free access.
 
-For the full story of Comenius's life, exile and ideas, read the **[Day 1 detour page]({{ '/stops/20a-comenius-museum/' | relative_url }})**. Here's what to look for today, with two education lovers in mind.
+For the full story of Comenius's life, exile and ideas, read the **[Day 1 detour page]({{ '/stops/20a-comenius-museum/' | relative_url }})**. Here's what to look for, especially if you're interested in teaching and learning.
 
 ## Read the museum like a teacher
 
