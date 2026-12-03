@@ -7,4 +7,4 @@ Built with Jekyll and deployed by GitHub Pages from the `main` branch.
 - Stops live in `_stops/` (one Markdown file each; front matter holds order, coordinates and walking directions).
 - Map: Leaflet (vendored in `assets/vendor/leaflet`) with OpenStreetMap tiles.
 
-Local preview: `jekyll serve` then open http://localhost:4000/vibe-orange/
+Local preview: `jekyll serve` then open http://localhost:4000/prague-with-claude/
