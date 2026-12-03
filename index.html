@@ -3,9 +3,7 @@ title: Prague on Foot
 ---
 {% assign d1 = site.stops | where_exp: "s", "s.detour != true" | where_exp: "s", "s.seasonal != true" %}
 <section class="hero">
-  <p class="kicker">A two-day self-guided guide to Prague</p>
   <h1>Prague on Foot</h1>
-  <p>Two days of self-guided walks with a map, directions and a short read at every stop. On <strong>Day 1</strong> you get to know the major sights. <strong>Day 2</strong> takes education as its theme.</p>
 </section>
 
 <div class="day-cards">
@@ -27,7 +25,7 @@ title: Prague on Foot
 
 <section class="prompts" id="prompts">
   <h2 class="section-title">Claude prompts</h2>
-  <p class="prompts-intro">This guide was built with Claude (the Claude Opus 5.5 model, in Claude Code) while we were in Prague. We started it on the morning of Day 1, sitting down at breakfast and trying to decide what to do with the rest of the day. We did it all on the Claude mobile app, mostly by voice, which was really handy: no laptop needed on this trip. Here are some of the prompts we used. Tap one to expand it.</p>
+  <p class="prompts-intro">This guide was built on the Claude mobile app (Opus 5.5) mostly by voice, which was really handy since I didn't bring my laptop on this trip. We started it on the morning of Day 1 in Prague, sitting down at breakfast and trying to decide what to do with the rest of the day. Here are some of the prompts we used. </p>
 
   <details class="prompt">
     <summary><span class="prompt-num">1</span><span>"Please build me a self-guided walking tour…"</span></summary>
