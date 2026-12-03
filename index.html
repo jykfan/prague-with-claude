@@ -25,6 +25,50 @@ title: Prague on Foot
   </a>
 </div>
 
+<section class="prompts" id="prompts">
+  <h2 class="section-title">Claude prompts</h2>
+  <p class="prompts-intro">This guide was built with Claude while we were in Prague. Here are some of the prompts we used. Tap one to expand it.</p>
+
+  <details class="prompt">
+    <summary><span class="prompt-num">1</span><span>"Please build me a self-guided walking tour…"</span></summary>
+    <div class="prompt-body">
+      <p class="prompt-note">This is the very first prompt, the one that created this website. We sent a screenshot of a map of the sights we wanted to see. Claude turned it into the Day 1 route, wrote the research for every stop and published the site.</p>
+      <div class="bubble bubble-user">
+        <p class="bubble-label">Prompt</p>
+        <img src="{{ '/assets/img/prompt-1-map.jpg' | relative_url }}" alt="Google Maps screenshot of central Prague with about fifty red pins and a route line, from Wenceslas Square through the Old Town, across Charles Bridge to Malá Strana and Kampa, and back over the river to the National Theatre" loading="lazy" width="700" height="451">
+        <p>I'm currently in Prague. Please build me a self-guided walking tour of the attractions in this attached map. You can put this guide in a Jekyll website and create research that we can read to learn about each attraction at each spot. Starting from the statue of St. Wenceslaus, Feel free to push to main and deploy the website directly.</p>
+      </div>
+      <p class="prompt-note">The result: <a href="{{ '/day-1/' | relative_url }}">Day 1: the major sights →</a></p>
+    </div>
+  </details>
+
+  <details class="prompt">
+    <summary><span class="prompt-num">2</span><span>"We are somewhere in the palace, what is this?"</span></summary>
+    <div class="prompt-body">
+      <p class="prompt-note">Exploring Prague Castle, we sent Claude a photo and asked what we were looking at.</p>
+      <div class="bubble bubble-user">
+        <p class="bubble-label">Prompt</p>
+        <img src="{{ '/assets/img/prompt-2-st-george.jpg' | relative_url }}" alt="Inside a Romanesque church with plain stone arches: in the foreground a painted wooden tomb showing a bearded prince holding a model of a church, with a Latin inscription; behind it a stone tomb and an iron-railed tomb, and visitors among the pillars" loading="lazy" width="1200" height="900">
+        <p>we are somewhere in the palace, what is this?</p>
+      </div>
+      <div class="bubble bubble-claude">
+        <p class="bubble-label">Claude</p>
+        <p>You're not in the palace any more. You're in <strong>St. George's Basilica</strong> (Bazilika sv. Jiří), the red-fronted church behind St. Vitus. The plain stone arches give it away: this is the <strong>Romanesque</strong> interior, the oldest surviving church building in the castle, from the section on the castle page.</p>
+        <p><strong>The painted wooden tomb in the foreground</strong> belongs to <strong>Prince Vratislav I</strong>, the father of St. Wenceslas. The Latin label reads roughly <em>"Hic iacet beatus Wratislaus, pater S. Wenceslai, fundator huius ecclesie"</em>: "Here lies the blessed Vratislav, father of St. Wenceslas, founder of this church." That's why the painting shows him holding a little model of a church with two white towers. It's the basilica you're standing in, which he founded around 920, shortly before he died.</p>
+        <p>That ties your day together:</p>
+        <ul>
+          <li><strong>Vratislav</strong> was the son of <strong>Bořivoj</strong>, who founded Prague Castle around 880.</li>
+          <li>His mother was <strong>St. Ludmila</strong>, the veiled woman on the left in your photo at the Wenceslas statue this morning. She's buried here too, in a side chapel off the raised choir. Look for her chapel to the right of the choir steps.</li>
+          <li>His sons were <strong>Wenceslas</strong>, the saint on the horse, and <strong>Boleslav</strong>, whose followers murdered Wenceslas.</li>
+        </ul>
+        <p><strong>The stone tomb and the iron-railed tomb behind it</strong> are graves of other early Přemyslid princes, who were buried in this church before St. Vitus became the royal burial place. I'm not certain which prince lies in which tomb, so check the label nearby.</p>
+        <p>The painted casket itself is much later than the burial: it's a late-medieval memorial, made long after Vratislav died.</p>
+      </div>
+      <p class="prompt-note">More on the castle: <a href="{{ '/stops/20-castle-prague-castle/' | relative_url }}">the Prague Castle detour →</a></p>
+    </div>
+  </details>
+</section>
+
 <div class="prose">
   <h2>Good to know</h2>
   <ul>
