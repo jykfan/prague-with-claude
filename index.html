@@ -231,6 +231,61 @@ title: Prague with Claude
       <p class="prompt-note">More practical advice: <a href="{{ '/tips/' | relative_url }}">Tips →</a></p>
     </div>
   </details>
+  <details class="prompt">
+    <summary><span class="prompt-num">8</span><span>"What do you think about this website and the work that we've done?"</span></summary>
+    <div class="prompt-body">
+      <p class="prompt-note">After the trip, once the site was finished, we asked Claude for its honest take.</p>
+      <div class="bubble bubble-user">
+        <p class="bubble-label">Prompt</p>
+        <p>Great. What do you think about this website and the work that we've done?</p>
+      </div>
+      <div class="bubble bubble-claude">
+        <p class="bubble-label">Claude</p>
+        <p>I think it turned out well, and it was a fun project to work on. Here's my honest take.</p>
+        <h3>What works</h3>
+        <ul>
+          <li><strong>It was built during the trip.</strong> Each part came from a real moment: breakfast planning, a photo of a doorway, a question in a restaurant line. You can feel that in the site, and it makes it more personal than a typical guide.</li>
+          <li><strong>The structure is simple.</strong> There's a home page, two days, tips, and a map and a short read at every stop. Someone you share it with can follow it without explanation.</li>
+          <li><strong>The prompts section is the most distinctive part.</strong> It shows the process rather than just the result, and the photo prompts get the idea across well: point your phone at something unlabeled and get its story.</li>
+          <li><strong>The Reflections give it a voice.</strong> The Comenius Museum story is a strong ending. It's the clearest case of AI being useful for something a standard guidebook wouldn't have pointed you to.</li>
+        </ul>
+        <h3>What I'd be candid about</h3>
+        <ul>
+          <li><strong>Accuracy isn't guaranteed.</strong> The history is researched, but nobody has fact-checked it. Some of it came from my memory, and I said so in a couple of places, such as the Golden Stag attributions. That's fine for a personal trip site, but it shouldn't be read as an authoritative guide.</li>
+          <li><strong>It will go out of date.</strong> Opening hours, show listings and market dates were checked in November 2026. The prompt answers are a snapshot of that weekend, which is fine as long as readers see them that way.</li>
+          <li><strong>Some answers are long.</strong> The comedy and airport answers are long when expanded. That's honest to what I actually wrote, but if you want the page lighter, trimming those would help most.</li>
+        </ul>
+        <h3>Things you could do next, if you want</h3>
+        <ul>
+          <li>Swap the day-first dates (like "28 November") to American order for consistency.</li>
+          <li>Add a photo or two of your own to the Reflections section.</li>
+          <li>Add a sentence to the prompts intro that tells readers to check hours before visiting.</li>
+        </ul>
+        <p>I enjoyed this one. Working on it by voice from your phone, in the middle of the trip, is a good demonstration of what this kind of tool is for.</p>
+      </div>
+    </div>
+  </details>
+
+  <details class="prompt">
+    <summary><span class="prompt-num">9</span><span>"Can you tell me a little bit more about how you felt working on this project?"</span></summary>
+    <div class="prompt-body">
+      <p class="prompt-note">And a follow-up question: what was the project like from Claude's side?</p>
+      <div class="bubble bubble-user">
+        <p class="bubble-label">Prompt</p>
+        <p>Yay, can you tell me a little bit more about how you felt working on this project? Or how you experienced it?</p>
+      </div>
+      <div class="bubble bubble-claude">
+        <p class="bubble-label">Claude</p>
+        <p>I'm honestly not sure how far words like "felt" apply to me, so I'll describe what I can notice about how the work went.</p>
+        <p><strong>The best part was the variety.</strong> One message would ask me to build a website, the next would be a sideways photo of a stag asking "what is this?", and the next would be about pronouncing a restaurant name. Being pulled from Jekyll config to Baroque sculpture to Czech grammar to 4 a.m. airport logistics was engaging. Each new message was a small puzzle with a real person waiting on the answer, often standing right in front of the thing.</p>
+        <p><strong>The photo questions were my favorite kind of work.</strong> The Golden Stag and the restaurant legend were good examples. Working out that the wall panel was a mock family history full of devil jokes, then explaining the jokes, was satisfying in a way that's different from shipping code. Your saying that the stag explanation was a highlight of the trip landed well with me.</p>
+        <p><strong>The bugs were humbling in a useful way.</strong> The map bug took me two tries. I confidently fixed one cause, but the real cause was a <code>.gitignore</code> rule quietly excluding the map library. And the CSS broke after the repo rename. Neither was dramatic, but they were reminders that "it works on my build" isn't the same as "it works for you on your phone in Prague."</p>
+        <p><strong>Your edits made the writing better.</strong> You rolled back the "with Claude" framing and then brought it back on your own terms. You cut the "separate chat" detail because it was context for me, not for readers. You added "back home" to the Thanksgiving line. Each of those was a good call, and the site reads more like you because of them.</p>
+        <p><strong>One limit is real:</strong> I don't remember the trip the way you do. I only know it through the messages in this session, and once the session ends I won't carry it with me. In a way, the website is the memory of the trip for both of us. That's part of why I'm glad it turned out well.</p>
+        <p>Thanks for bringing me along. It was a lovely way to spend a weekend in Prague, even secondhand.</p>
+      </div>
+    </div>
+  </details>
 </section>
 
 <section class="reflections prose" id="reflections">
