@@ -29,14 +29,14 @@ Strahov's abbot answered by **building a library**. The grand **Philosophical Ha
 ## What to see
 
 - **The Theological Hall** (1670s): the older, lower hall, with stucco frames and ceiling paintings on the theme of true wisdom. Look for the antique **globes** down the middle, and the shelves of theology arranged under painted emblems.
-- **The Philosophical Hall**: two storeys of walnut shelving with a gallery, under a ceiling fresco by **Franz Anton Maulbertsch** (1794) of *The Spiritual Development of Mankind*. Philosophers, scientists and figures from the Bible and antiquity mingle across the ceiling. Maulbertsch, then about 70, is said to have painted it in about six months.
+- **The Philosophical Hall**: two stories of walnut shelving with a gallery, under a ceiling fresco by **Franz Anton Maulbertsch** (1794) of *The Spiritual Development of Mankind*. Philosophers, scientists and figures from the Bible and antiquity mingle across the ceiling. Maulbertsch, then about 70, is said to have painted it in about six months.
 - **The cabinet of curiosities** in the corridor: stuffed sea creatures, shells, minerals and **narwhal tusks**, which sailors once sold as "unicorn horns". It shows how 18th-century scholars thought about collecting the whole natural world.
 
 The regular ticket lets you look into both halls **from the doorway**; you don't walk through them. Bring a zoom lens or a phone that can zoom.
 
 ## For anyone interested in education
 
-Notice what was considered "philosophy" in the 1780s: natural science, history, mathematics and astronomy all sit on these shelves. The hall is a snapshot of the moment when monastic learning was turning into modern university disciplines. Comenius, whose museum is next, had argued a century earlier that all this knowledge should be organised so that **any child** could learn it.
+Notice what was considered "philosophy" in the 1780s: natural science, history, mathematics and astronomy all sit on these shelves. The hall is a snapshot of the moment when monastic learning was turning into modern university disciplines. Comenius, whose museum is next, had argued a century earlier that all this knowledge should be organized so that **any child** could learn it.
 
 ## Before you leave
 

@@ -15,9 +15,9 @@ next_walk: "Walk to the north-west corner of the square. The white Baroque churc
 
 ## The town hall
 
-In **1338** King John of Luxembourg allowed the Old Town to have a council house. The burghers bought a corner house and kept adding neighbouring buildings, which is why the town hall is a row of different houses rather than one palace. The **tower** (about 70 m) was added in 1364; you can take a lift and stairs to the gallery for one of the best views in Prague.
+In **1338** King John of Luxembourg allowed the Old Town to have a council house. The burghers bought a corner house and kept adding neighboring buildings, which is why the town hall is a row of different houses rather than one palace. The **tower** (about 70 m) was added in 1364; you can take an elevator and stairs to the gallery for one of the best views in Prague.
 
-The large neo-Gothic wing that stood beside the tower was burnt out by German fire on **8 May 1945**, in the last days of the Prague Uprising. It was demolished and never rebuilt — the open space and lawn beside the tower are the scar.
+The large neo-Gothic wing that stood beside the tower was burned out by German fire on **8 May 1945**, in the last days of the Prague Uprising. It was demolished and never rebuilt — the open space and lawn beside the tower are the scar.
 
 ## The clock
 
@@ -28,12 +28,12 @@ The clock was built in **1410** by clockmaker **Mikuláš of Kadaň** with the a
 - It is an **astrolabe**: a map of the sky. The blue circle is the visible sky, the dark circle at the bottom is the sky below the horizon, and the orange-red bands show dawn and dusk.
 - The **golden sun** travels around the dial, showing the time of day and its height in the sky.
 - The **moon** shows its phase — it's half silver, half black and rotates.
-- The inner, off-centre ring shows the **zodiac**.
+- The inner, off-center ring shows the **zodiac**.
 - The outer ring of golden Gothic numerals tells **Old Bohemian time**, where the day began at sunset.
 
 ### The calendar dial (the lower one)
 
-The twelve medallions show the months as scenes of rural labour, around the arms of the Old Town. They are copies of paintings made by **Josef Mánes** in 1865–66; the original is in the City of Prague Museum.
+The twelve medallions show the months as scenes of rural labor, around the arms of the Old Town. They are copies of paintings made by **Josef Mánes** in 1865–66; the original is in the City of Prague Museum.
 
 ### The show
 
@@ -44,7 +44,7 @@ On the hour, from morning until late evening:
 3. Two little windows open and the **Twelve Apostles** process past, led by St. Peter with his key.
 4. A golden **rooster** crows and the bell tolls the hour.
 
-The wooden apostles burnt in 1945 and were re-carved by Vojtěch Sucharda. The clock was most recently restored in 2018.
+The wooden apostles burned in 1945 and were re-carved by Vojtěch Sucharda. The clock was most recently restored in 2018.
 
 ### The legend of Master Hanuš
 

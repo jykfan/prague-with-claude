@@ -15,7 +15,7 @@ next_walk: "Walk west along Široká back across Pařížská, then turn right o
 
 ## Prague's Jewish Town
 
-Jews lived in Prague from at least the 10th century. From the 13th century they were confined to a walled ghetto here, between Old Town Square and the river. It was one of the largest and most important Jewish communities in Europe — home to scholars like Rabbi Loew and the banker-philanthropist Mordecai Maisel. In 1781–82 Emperor **Joseph II** relaxed many restrictions, and the quarter was renamed **Josefov** in his honour in 1850, when it became a district of Prague.
+Jews lived in Prague from at least the 10th century. From the 13th century they were confined to a walled ghetto here, between Old Town Square and the river. It was one of the largest and most important Jewish communities in Europe — home to scholars like Rabbi Loew and the banker-philanthropist Mordecai Maisel. In 1781–82 Emperor **Joseph II** relaxed many restrictions, and the quarter was renamed **Josefov** in his honor in 1850, when it became a district of Prague.
 
 The **Jewish Museum in Prague** today looks after six of the historic sites (Maisel, Pinkas, Klausen and Spanish synagogues, the Ceremonial Hall and the Old Jewish Cemetery), all on one combined ticket. Ironically, many of its collections survived because the Nazis gathered Jewish objects from Bohemia and Moravia here. The museum is **closed on Saturdays and Jewish holidays**.
 

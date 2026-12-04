@@ -17,7 +17,7 @@ next_walk: "Leave Lucerna by the Vodičkova exit, turn right, then take the pass
 
 Prague's New Town is honeycombed with **pasáže** — covered arcades that cut through whole blocks. Lucerna ("lantern") is the grandest. It was built between 1907 and 1921 by the builder-entrepreneur **Vácslav Havel**, grandfather of the dissident playwright and president **Václav Havel**. It was one of the first buildings in Prague to use reinforced concrete, and it was conceived as a self-contained entertainment world: cinema, ballroom, cabaret, cafés and shops under one roof.
 
-After 1948 the communists nationalised it. In the 1990s it was returned to the Havel family, and today it is owned by Václav Havel's widow, Dagmar Havlová.
+After 1948 the communists nationalized it. In the 1990s it was returned to the Havel family, and today it is owned by Václav Havel's widow, Dagmar Havlová.
 
 ## What to look for
 

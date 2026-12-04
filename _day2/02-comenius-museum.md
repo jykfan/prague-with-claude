@@ -30,7 +30,7 @@ For the full story of Comenius's life, exile and ideas, read the **[Day 1 detour
 - go from **simple to complex**, and from the known to the unknown;
 - use the child's **mother tongue** first;
 - make school **pleasant** ("a workshop of humanity"), not a place of fear and beating;
-- organise children into **graded classes** with a clear sequence of material and a school year.
+- organize children into **graded classes** with a clear sequence of material and a school year.
 
 **3. The history of Czech schools.** Later rooms show schooling in the Czech lands after Comenius: Maria Theresa's 1774 reform, which made school compulsory, old slates and school benches, textbooks and teaching aids. Ask yourselves which of Comenius's ideas took 200 years to arrive.
 

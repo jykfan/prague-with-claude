@@ -15,7 +15,7 @@ next_walk: "Walk up Mostecká street, straight ahead, to Malostranské náměst�
 
 ## Two towers, two eras
 
-- The **lower tower**, on the left, is the oldest structure on the bridge — a **Romanesque** tower from the 12th century that guarded the earlier Judith Bridge. It was later remodelled in Renaissance style.
+- The **lower tower**, on the left, is the oldest structure on the bridge — a **Romanesque** tower from the 12th century that guarded the earlier Judith Bridge. It was later remodeled in Renaissance style.
 - The **taller tower**, on the right, was built in **1464** under King **George of Poděbrady**, in imitation of the Old Town Bridge Tower you passed through. It's the one you can climb.
 
 The gate between them, with the coat of arms of the Old and Lesser Towns, was added at the beginning of the 15th century.
@@ -26,6 +26,6 @@ The view from the gallery is the reverse of the one from the Old Town side: down
 
 ## Welcome to the Lesser Town
 
-**Malá Strana** ("the Little Side") was founded in **1257** by King Ottokar II, who invited German merchants to settle below the castle. After a devastating fire in 1541, aristocrats bought up the burnt plots and built the Renaissance and Baroque palaces that still line its streets — many of which are now embassies and government buildings, including the Czech parliament.
+**Malá Strana** ("the Little Side") was founded in **1257** by King Ottokar II, who invited German merchants to settle below the castle. After a devastating fire in 1541, aristocrats bought up the burned plots and built the Renaissance and Baroque palaces that still line its streets — many of which are now embassies and government buildings, including the Czech parliament.
 
 As you walk up **Mostecká** street, look up at the house signs and the Baroque doorways. The Lesser Town was the setting for many of the stories of 19th-century writer **Jan Neruda**, whose name is given to the street leading up to the Castle.

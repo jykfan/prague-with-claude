@@ -15,7 +15,7 @@ next_walk: "Leave the garden through the church courtyard onto Jungmannovo nám�
 
 ## The garden
 
-This walled garden once belonged to the monastery of the **Franciscans**, who took over the neighbouring church in 1604. It was opened to the public in 1950 and today is a calm square of rose beds, benches and fruit trees surrounded by the backs of Wenceslas Square's buildings — one of the best places in the centre to sit down for ten minutes.
+This walled garden once belonged to the monastery of the **Franciscans**, who took over the neighboring church in 1604. It was opened to the public in 1950 and today is a calm square of rose beds, benches and fruit trees surrounded by the backs of Wenceslas Square's buildings — one of the best places in the center to sit down for ten minutes.
 
 ## Church of Our Lady of the Snows
 

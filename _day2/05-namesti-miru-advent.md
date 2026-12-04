@@ -10,12 +10,12 @@ maps_query: "Náměstí Míru, Praha 2"
 time: "1 h +"
 built: "Church 1888–1892"
 cost: "Free"
-summary: "A neighbourhood Christmas market under the spires of a church to St. Ludmila, a calmer, more local end to the day. Outside Advent, it's still a lovely square for an evening drink."
+summary: "A neighborhood Christmas market under the spires of a church to St. Ludmila, a calmer, more local end to the day. Outside Advent, it's still a lovely square for an evening drink."
 ---
 
 > **Best during Advent.** Prague 2 holds a traditional pre-Christmas festival here, and the district's Christmas tree is lit on the **first Sunday of Advent** (in 2026, 29 November, from 13:00). Check Prague 2's event page for this year's dates, or just come at dusk. Tram **22** stops right here.
 
-## A neighbourhood square
+## A neighborhood square
 
 **Náměstí Míru** ("Peace Square") is the heart of **Vinohrady**, the "vineyards" district: the vines of Charles IV once grew here. In the late 19th century it filled with elegant apartment blocks for the Czech middle class. The market here is smaller and more local than Old Town Square: more families and locals, fewer tour groups.
 
@@ -28,7 +28,7 @@ Look at the main portal: the relief of Christ with St. Wenceslas and St. Ludmila
 ## Also on the square
 
 - **Vinohrady Theatre** (*Divadlo na Vinohradech*, 1909), with its Art Nouveau façade and gilded statues of Bravery and Truth on the roof.
-- **Národní dům na Vinohradech**, the neighbourhood's grand community hall and ballroom.
+- **Národní dům na Vinohradech**, the neighborhood's grand community hall and ballroom.
 
 ## Advent customs to watch for
 

@@ -31,7 +31,7 @@ Highlights, roughly in the order you meet them walking from the Old Town side:
 - **The Crucifix** (near the Old Town end): the oldest decoration on the bridge. Its gilded Hebrew inscription, "Holy, holy, holy is the Lord", was paid for in 1696 by a fine imposed on a Jewish man accused of mocking the cross. Plaques added in 2000 explain this history of humiliation.
 - **St. John of Nepomuk** (about halfway across): the first statue on the bridge (1683) and the only one cast in bronze. John was the vicar general of the Archbishop of Prague; in 1393 King Wenceslas IV had him tortured and thrown from the bridge. Legend says it was because he refused to reveal the queen's confession. Visitors rub the bronze reliefs on the plinth for luck (that's why they shine).
 - A little further on, a small **bronze cross with five stars** set in the parapet marks the spot where he is said to have been thrown into the river. Touch it and make a wish.
-- **St. Luthgard** (towards the Lesser Town end), by Matthias Braun — often considered the finest sculpture on the bridge: the blind nun kissing the wounds of Christ who has bent down from the cross towards her.
+- **St. Luthgard** (toward the Lesser Town end), by Matthias Braun — often considered the finest sculpture on the bridge: the blind nun kissing the wounds of Christ who has bent down from the cross toward her.
 - **Bruncvík**: look over the south parapet where the bridge crosses Kampa Island for the knight with a golden sword — a legendary Czech hero whose magic sword is said to be walled into the bridge.
 
 ## Tips

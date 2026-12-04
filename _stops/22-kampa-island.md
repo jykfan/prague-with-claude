@@ -34,4 +34,4 @@ Outside, look for:
 
 ## Kampa Park
 
-South of the museum the island opens into a big, shady park — a favourite of local families, perfect for a picnic or a rest before the last stretch. The view across the water to the Old Town's riverside and the National Theatre is superb.
+South of the museum the island opens into a big, shady park — a favorite of local families, perfect for a picnic or a rest before the last stretch. The view across the water to the Old Town's riverside and the National Theatre is superb.

@@ -26,7 +26,7 @@ From bottom to top:
 - Above them, standing figures of the Bohemian patron saints **St. Adalbert** and **St. Sigismund**.
 - Look for the **kingfisher** in a knotted towel — a symbol of Wenceslas IV that appears on several of his buildings.
 
-The western side, facing the river, lost its sculptures when the **Swedish army** stormed the bridge in **1648**, the last battle of the Thirty Years' War. A plaque on that side commemorates the defence.
+The western side, facing the river, lost its sculptures when the **Swedish army** stormed the bridge in **1648**, the last battle of the Thirty Years' War. A plaque on that side commemorates the defense.
 
 ### A grim display
 

@@ -2,7 +2,7 @@
 title: "Day 1: The classic walking tour"
 permalink: /day-1/
 tour: stops
-summary: "A self-guided walk across Prague's historic centre, from the statue of St. Wenceslas to the National Theatre, with a short history of every stop."
+summary: "A self-guided walk across Prague's historic center, from the statue of St. Wenceslas to the National Theatre, with a short history of every stop."
 ---
 {% assign stops = site.stops | sort: "order" %}
 {% assign main = stops | where_exp: "s", "s.detour != true" %}
@@ -11,7 +11,7 @@ summary: "A self-guided walk across Prague's historic centre, from the statue of
 <section class="hero">
   <p class="kicker">Day 1 · The classic walking tour</p>
   <h1>From St. Wenceslas to the National Theatre</h1>
-  <p>The big walk through Prague's historic centre. It starts under the bronze saint at the top of <strong>Wenceslas Square</strong> and heads down through the New Town. From there it crosses the <strong>Old Town</strong> and the <strong>Jewish Quarter</strong>, then goes over <strong>Charles Bridge</strong> into the Lesser Town. The last stretch runs south along <strong>Kampa Island</strong> and back across the river to the National Theatre.</p>
+  <p>The big walk through Prague's historic center. It starts under the bronze saint at the top of <strong>Wenceslas Square</strong> and heads down through the New Town. From there it crosses the <strong>Old Town</strong> and the <strong>Jewish Quarter</strong>, then goes over <strong>Charles Bridge</strong> into the Lesser Town. The last stretch runs south along <strong>Kampa Island</strong> and back across the river to the National Theatre.</p>
   <p>Every stop has a short read on its history, the legends and what to look for, plus walking directions to the next one. Optional detours go up to <strong>Prague Castle</strong> and to the <strong>Comenius Museum</strong>. A seasonal stop covers the <strong>Christmas markets</strong> (late November to early January).</p>
   <ul class="stats">
     <li><strong>{{ numbered | size }}</strong><span>stops + {{ detours | size }} detours</span></li>

@@ -17,7 +17,7 @@ next_walk: "Walk east along Havelská to its end, then turn left on Železná. T
 
 In the 1230s King Wenceslas I founded a new merchants' quarter here called **Havelské město** — "Gall's Town", after its church of **St. Gall (sv. Havel)**, whose baroque façade you can see at the end of the street. The wide street was built as a market place, with arcaded houses along it, and a market has been held here more or less continuously ever since.
 
-Look at the houses on the north side of Havelská: many still sit on **Gothic arcades**, and their ground floors are below today's street level. Medieval Prague's streets were raised by several metres from the 13th century onwards to protect against Vltava floods, which is why so many Old Town buildings have Romanesque or Gothic rooms in their cellars.
+Look at the houses on the north side of Havelská: many still sit on **Gothic arcades**, and their ground floors are below today's street level. Medieval Prague's streets were raised by several meters from the 13th century onwards to protect against Vltava floods, which is why so many Old Town buildings have Romanesque or Gothic rooms in their cellars.
 
 ## Today
 

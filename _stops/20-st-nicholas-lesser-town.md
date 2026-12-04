@@ -10,7 +10,7 @@ time: "30 min"
 built: "1704–1755"
 cost: "Ticketed · belfry separate"
 summary: "The high point of Prague Baroque: a soaring dome, a ceiling fresco the size of a tennis court several times over, and an organ Mozart played."
-next_walk: "Walk back down Mostecká towards the bridge. Just before the bridge towers, turn right on Lázeňská and continue to the little square Velkopřevorské náměstí. The Lennon Wall is on the right — about 6 minutes."
+next_walk: "Walk back down Mostecká toward the bridge. Just before the bridge towers, turn right on Lázeňská and continue to the little square Velkopřevorské náměstí. The Lennon Wall is on the right — about 6 minutes."
 ---
 
 ## A Jesuit showpiece

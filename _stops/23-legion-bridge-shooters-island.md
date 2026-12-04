@@ -15,13 +15,13 @@ next_walk: "Climb back up to the bridge and walk east to the Old Town bank. The 
 
 ## Legion Bridge
 
-The bridge was built in 1898–1901 and was originally named after **Emperor Franz I**. In 1919 it was renamed **Most Legií** to honour the **Czechoslovak Legions** — Czech and Slovak soldiers who fought on the Allied side in the First World War, most famously crossing Siberia in an armoured train, and whose exploits helped win international recognition for Czechoslovakia. The name was changed by both the Nazi and communist regimes and restored in 1990.
+The bridge was built in 1898–1901 and was originally named after **Emperor Franz I**. In 1919 it was renamed **Most Legií** to honor the **Czechoslovak Legions** — Czech and Slovak soldiers who fought on the Allied side in the First World War, most famously crossing Siberia in an armored train, and whose exploits helped win international recognition for Czechoslovakia. The name was changed by both the Nazi and communist regimes and restored in 1990.
 
 Look for the ornate lamp posts and the stone obelisk-like pylons at each end. Trams 9, 22 and 23 cross here.
 
 ## Shooters' Island (Střelecký ostrov)
 
-Halfway across, a staircase leads down to **Střelecký ostrov**. Its name comes from the Prague marksmen's guild, whose members practised **archery and shooting** here from the 15th century.
+Halfway across, a staircase leads down to **Střelecký ostrov**. Its name comes from the Prague marksmen's guild, whose members practiced **archery and shooting** here from the 15th century.
 
 The island is also a place of firsts in Czech civic life:
 

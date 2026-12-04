@@ -9,7 +9,7 @@ lng: 14.42810
 time: "15 min"
 built: "1887–1924"
 cost: "Free"
-summary: "Prague's favourite meeting point and the stage for a century of Czech history, from the birth of Czechoslovakia to the Velvet Revolution."
+summary: "Prague's favorite meeting point and the stage for a century of Czech history, from the birth of Czechoslovakia to the Velvet Revolution."
 next_walk: "Walk downhill along the left-hand (south-west) side of Wenceslas Square for about 350 m. Turn left into the Lucerna passage at Štěpánská/Vodičkova (look for the LUCERNA sign) — about 5 minutes."
 ---
 
@@ -23,7 +23,7 @@ The sculptor **Josef Václav Myslbek** spent almost four decades on it, from the
 
 - **St. Ludmila** — Wenceslas's grandmother, who raised him as a Christian (and was herself murdered).
 - **St. Procopius** — the 11th-century abbot of Sázava.
-- **St. Agnes of Bohemia** — the princess who founded a convent and hospital in the Old Town; she was canonised in November 1989, days before the Velvet Revolution, which many Czechs took as a sign.
+- **St. Agnes of Bohemia** — the princess who founded a convent and hospital in the Old Town; she was canonized in November 1989, days before the Velvet Revolution, which many Czechs took as a sign.
 - **St. Adalbert (Vojtěch)** — Bishop of Prague and missionary.
 
 Read the inscription on the plinth: *"Svatý Václave, vévodo české země, kníže náš, nedej zahynouti nám ni budoucím"* — "St. Wenceslas, Duke of the Czech land, our prince, do not let us or our descendants perish."
@@ -34,7 +34,7 @@ The "square" is really a 750 m boulevard. **Charles IV** laid it out in 1348 as 
 
 - **28 October 1918** — crowds gathered here to celebrate the independence of Czechoslovakia.
 - **August 1968** — Warsaw Pact tanks rolled in to crush the Prague Spring. Soviet gunfire scarred the façade of the National Museum behind you; during its recent restoration the bullet holes were filled with deliberately lighter stone so they remain visible.
-- **January 1969** — student **Jan Palach** set himself on fire near the museum steps in protest at the occupation. A bronze cross set into the pavement just below the statue remembers him and **Jan Zajíc**, who followed a month later.
+- **January 1969** — student **Jan Palach** set himself on fire near the museum steps in protest at the occupation. A bronze cross set into the ground just below the statue remembers him and **Jan Zajíc**, who followed a month later.
 - **November 1989** — hundreds of thousands filled the square night after night during the **Velvet Revolution**. Václav Havel and Alexander Dubček addressed them from the balcony of the Melantrich building (No. 36, on the left as you walk down).
 
 > **Look back uphill** at the **National Museum** (Josef Schulz, 1885–1891), a neo-Renaissance temple to the Czech national revival. It reopened in 2018 after a long renovation; the main hall and dome are worth a visit on another day.
@@ -42,4 +42,4 @@ The "square" is really a 750 m boulevard. **Charles IV** laid it out in 1348 as 
 ## While you're here
 
 - If you're visiting in late November or December, the square hosts a Christmas market.
-- The Prague State Opera, a gorgeous 1888 theatre, is a short detour to the right of the museum.
+- The Prague State Opera, a gorgeous 1888 theater, is a short detour to the right of the museum.

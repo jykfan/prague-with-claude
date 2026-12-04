@@ -9,7 +9,7 @@ lng: 14.42580
 time: "10 min (+ coffee)"
 built: "1911–1912"
 cost: "Exterior free · café"
-summary: "The world's first Cubist building, sitting politely among Baroque neighbours on the Royal Route."
+summary: "The world's first Cubist building, sitting politely among Baroque neighbors on the Royal Route."
 next_walk: "Continue west along Celetná to its end. It opens straight onto Old Town Square, with Týn Church rising on your right — 3 minutes."
 ---
 
@@ -25,7 +25,7 @@ The building takes its name from the small **Black Madonna statue** in a gilded 
 
 ## Inside
 
-- **Grand Café Orient**, on the first floor, was the only Cubist café ever built. It closed in the 1920s but was meticulously reconstructed in 2005 — Cubist lamps, chairs, coat hooks and all. Their *věneček* (choux-pastry ring) is a classic.
+- **Grand Café Orient**, on the second floor (the first floor, in European terms), was the only Cubist café ever built. It closed in the 1920s but was meticulously reconstructed in 2005 — Cubist lamps, chairs, coat hooks and all. Their *věneček* (choux-pastry ring) is a classic.
 - Look at the **staircase** banister as you go up: Gočár's design is as sculptural as the façade.
 
 ## Celetná street

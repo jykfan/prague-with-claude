@@ -9,7 +9,7 @@ lng: 14.42130
 time: "30 min"
 built: "Square since the 12th century · Týn Church 14th–16th c."
 cost: "Square free · Týn Church small donation"
-summary: "The heart of Prague for nine centuries — Gothic spires, a reformer's memorial, and a pavement that remembers executions and revolutions."
+summary: "The heart of Prague for nine centuries — Gothic spires, a reformer's memorial, and paving stones that remember executions and revolutions."
 next_walk: "In season (28 Nov – 6 Jan), step into the Christmas market that fills the square around you — the next page is a short guide to it. Otherwise, walk to the tall tower of the Old Town Hall in the south-west corner; the Astronomical Clock is on its south side."
 ---
 
@@ -28,9 +28,9 @@ The two black spires of the **Church of Our Lady before Týn** (around 80 m tall
 
 ## Jan Hus Memorial
 
-The huge Art Nouveau monument in the middle is by **Ladislav Šaloun**, unveiled in 1915 on the 500th anniversary of the burning of the reformer **Jan Hus** at the Council of Constance (6 July 1415). Hus stands tall among two groups: the defeated Protestants who went into exile after 1620, and a young mother representing national rebirth. The inscription reads *"Milujte se, pravdy každému přejte"* — "Love one another, and wish the truth to everyone." Hus preached in Czech, criticised the sale of indulgences and church wealth, and inspired the Hussite movement a century before Luther.
+The huge Art Nouveau monument in the middle is by **Ladislav Šaloun**, unveiled in 1915 on the 500th anniversary of the burning of the reformer **Jan Hus** at the Council of Constance (6 July 1415). Hus stands tall among two groups: the defeated Protestants who went into exile after 1620, and a young mother representing national rebirth. The inscription reads *"Milujte se, pravdy každému přejte"* — "Love one another, and wish the truth to everyone." Hus preached in Czech, criticized the sale of indulgences and church wealth, and inspired the Hussite movement a century before Luther.
 
-## Read the pavement
+## Read the paving stones
 
 - **27 white crosses** in the paving in front of the Old Town Hall mark where 27 leaders of the Bohemian Protestant uprising were executed on **21 June 1621**, after the Battle of White Mountain. Their heads were hung on the Old Town Bridge Tower (Stop 17).
 - **The Prague Meridian** — a brass line near the Marian column marks the meridian used for telling time: the shadow of the column fell across it at noon.

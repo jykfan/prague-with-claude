@@ -16,7 +16,7 @@ summary: "Prague's big Christmas markets on Old Town Square and Wenceslas Square
 next_walk: "Walk to the tall tower of the Old Town Hall in the south-west corner of the square. The Astronomical Clock is on its south side — 1 minute."
 ---
 
-> **Seasonal stop — late November to early January.** The main markets on **Old Town Square** and **Wenceslas Square** run from the end of November until about **6 January** (in 2026–27: 28 November to 6 January), with stalls usually open **daily 10:00–22:00**. Hours change over the holidays: guides report shorter hours on Christmas Eve (roughly 10:00–14:00). The **Old Town Square tree is lit for the first time on opening day**, and the lighting is then repeated each evening; check the organisers' schedule for times, or simply come back after dark (from about 16:30 in December). Opening day is very busy. Outside the season, skip this page.
+> **Seasonal stop — late November to early January.** The main markets on **Old Town Square** and **Wenceslas Square** run from the end of November until about **6 January** (in 2026–27: 28 November to 6 January), with stalls usually open **daily 10:00–22:00**. Hours change over the holidays: guides report shorter hours on Christmas Eve (roughly 10:00–14:00). The **Old Town Square tree is lit for the first time on opening day**, and the lighting is then repeated each evening; check the organizers' schedule for times, or simply come back after dark (from about 16:30 in December). Opening day is very busy. Outside the season, skip this page.
 
 ## Two markets on this walk
 
@@ -28,7 +28,7 @@ This is the market of the postcards. Wooden huts fill the square around the Jan 
 
 You walked past the second big market at the lower, Můstek end of Wenceslas Square (between Stops 2 and 3). It's a little smaller and a little less hectic, and it's a good alternative if Old Town Square is shoulder-to-shoulder.
 
-Smaller markets also pop up elsewhere in the season. **Republic Square** (náměstí Republiky) is beside the Municipal House (Stop 7). **Prague Castle** has its own Christmas programme (see the castle detour). Each has its own dates, so check before going.
+Smaller markets also pop up elsewhere in the season. **Republic Square** (náměstí Republiky) is beside the Municipal House (Stop 7). **Prague Castle** has its own Christmas program (see the castle detour). Each has its own dates, so check before going.
 
 ## What to eat and drink
 

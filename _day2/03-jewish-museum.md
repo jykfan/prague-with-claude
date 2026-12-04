@@ -26,15 +26,15 @@ On the ground floor of the Pinkas Synagogue, the names of **77,297** Jewish men,
 
 From 1941 the Nazis turned the garrison town of **Terezín** (Theresienstadt), 60 km north of Prague, into a ghetto and transit camp. Around 15,000 children passed through it. Most were later deported to Auschwitz and other camps, and most did not survive.
 
-Schooling was officially banned in the ghetto. The adults organised it anyway.
+Schooling was officially banned in the ghetto. The adults organized it anyway.
 
 ### Friedl Dicker-Brandeis
 
 **Friedl Dicker-Brandeis** (1898–1944) was a Vienna-born artist trained at the **Bauhaus**, the famous German school of art and design. Deported to Terezín in 1942, she gave secret art lessons to children in the children's homes, using whatever paper she could find: forms, ledgers, wrapping paper.
 
-Her teaching was not about producing pretty pictures. She believed drawing could help children make sense of chaos, express fear, and remember a normal life. She had them draw what they saw, what they remembered and what they dreamed of. The results are on these walls: Prague streets, holiday dinners, gardens and butterflies, next to queues for food, bunk beds and transports.
+Her teaching was not about producing pretty pictures. She believed drawing could help children make sense of chaos, express fear, and remember a normal life. She had them draw what they saw, what they remembered and what they dreamed of. The results are on these walls: Prague streets, holiday dinners, gardens and butterflies, next to lines for food, bunk beds and transports.
 
-In autumn 1944, before her own deportation to Auschwitz, she packed **about 4,500 drawings into two suitcases** and left them in the ghetto. She was murdered soon after arriving. The suitcases survived and were brought to Prague's Jewish community after the war. Each drawing is labelled with the child's name and, usually, their fate.
+In autumn 1944, before her own deportation to Auschwitz, she packed **about 4,500 drawings into two suitcases** and left them in the ghetto. She was murdered soon after arriving. The suitcases survived and were brought to Prague's Jewish community after the war. Each drawing is labeled with the child's name and, usually, their fate.
 
 ### Connecting the day
 

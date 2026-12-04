@@ -10,8 +10,8 @@ maps_query: "Palác Koruna, Václavské náměstí 1, Praha"
 time: "30 min"
 built: "1911–1914 · 1922–1925"
 cost: "Free"
-summary: "If you liked the Lucerna passage on Day 1: an Art Nouveau arcade under a glass dome and a crown, and a 'national-style' palace whose basement theatre became the headquarters of the Velvet Revolution."
-next_walk: "Walk to the Národní třída tram stop on Spálená and take tram 22 heading east (towards Nádraží Hostivař) a few stops to Náměstí Míru. Or walk 20 minutes up Wenceslas Square, past the St. Wenceslas statue, and along Vinohradská. The red-brick twin spires of St. Ludmila mark the square."
+summary: "If you liked the Lucerna passage on Day 1: an Art Nouveau arcade under a glass dome and a crown, and a 'national-style' palace whose basement theater became the headquarters of the Velvet Revolution."
+next_walk: "Walk to the Národní třída tram stop on Spálená and take tram 22 heading east (toward Nádraží Hostivař) a few stops to Náměstí Míru. Or walk 20 minutes up Wenceslas Square, past the St. Wenceslas statue, and along Vinohradská. The red-brick twin spires of St. Ludmila mark the square."
 next_heading: "On to Náměstí Míru"
 ---
 
@@ -31,7 +31,7 @@ After independence in 1918, Czech architects wanted a "national style" that look
 
 ### The Velvet Revolution's war room
 
-In the basement is a theatre that was home to **Laterna Magika**. In **November 1989**, in the days after the student demonstration of 17 November, the theatre became the headquarters of **Civic Forum**, the movement led by Václav Havel. Strategy was planned here in the dressing rooms, and press conferences were held on the stage, until the communist regime gave up power. From here, Havel and his colleagues went to address the crowds from the Melantrich balcony on Wenceslas Square (Day 1, Stop 1), a few minutes down the hill from the St. Wenceslas statue.
+In the basement is a theater that was home to **Laterna Magika**. In **November 1989**, in the days after the student demonstration of 17 November, the theater became the headquarters of **Civic Forum**, the movement led by Václav Havel. Strategy was planned here in the dressing rooms, and press conferences were held on the stage, until the communist regime gave up power. From here, Havel and his colleagues went to address the crowds from the Melantrich balcony on Wenceslas Square (Day 1, Stop 1), a few minutes down the hill from the St. Wenceslas statue.
 
 ### The passage
 

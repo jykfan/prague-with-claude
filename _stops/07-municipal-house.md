@@ -35,4 +35,4 @@ Architects **Antonín Balšánek** and **Osvald Polívka** designed it, and almo
 
 On **28 October 1918** the National Committee proclaimed the **independence of Czechoslovakia** in this building. In November 1989 the first meetings between the Civic Forum opposition and the communist government took place here too.
 
-> Guided tours of the interior run several times a day; tickets are sold at the information centre in the basement or online.
+> Guided tours of the interior run several times a day; tickets are sold at the information center in the basement or online.

@@ -12,7 +12,7 @@ maps_query: "Pedagogické muzeum J. A. Komenského, Valdštejnská 20, Praha"
 time: "45 min + 20 min walking"
 cost: "Ticketed (small fee)"
 summary: "A short detour to the museum of John Amos Comenius, the exiled Czech bishop called the father of modern education — with the Wallenstein Garden next door."
-next_walk: "Walk back down to Malostranské náměstí, then down Mostecká towards the bridge. Just before the bridge towers, turn right on Lázeňská and continue to Velkopřevorské náměstí and the Lennon Wall — about 10 minutes."
+next_walk: "Walk back down to Malostranské náměstí, then down Mostecká toward the bridge. Just before the bridge towers, turn right on Lázeňská and continue to Velkopřevorské náměstí and the Lennon Wall — about 10 minutes."
 ---
 
 > **Optional detour.** Coming down from Prague Castle via the Old Castle Stairs, turn right at Klárov onto Valdštejnská and you will pass the museum. From Malostranské náměstí (Stop 20), walk uphill on **Tomášská** street to **Valdštejnské náměstí**, then turn right onto **Valdštejnská**. The museum is at **No. 20** — about 5–10 minutes. Check current opening hours before you go: small museums like this often close on Mondays and over lunch.
@@ -30,7 +30,7 @@ Comenius argued, centuries ahead of his time, that:
 - **everyone** should be educated — rich and poor, **girls as well as boys**;
 - children should learn in their **mother tongue** first, not in Latin;
 - teaching should go from the simple to the complex, through the **senses** and through play, not by rote and the rod;
-- schools should be organised in **graded classes** with a set curriculum.
+- schools should be organized in **graded classes** with a set curriculum.
 
 His key works include the *Great Didactic* (*Didactica magna*), the language textbook *Janua linguarum reserata* (1631), which was translated into many languages, and ***Orbis sensualium pictus*** (1658) — "The Visible World in Pictures", often called the first illustrated textbook for children. His allegorical *The Labyrinth of the World and the Paradise of the Heart* is a classic of Czech literature.
 

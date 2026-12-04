@@ -24,7 +24,7 @@ Between 1918 and 1939 the building served as the **parliament** (Chamber of Depu
 
 ## Mendelssohn on the roof
 
-The balustrade along the roof is lined with statues of composers. During the Nazi occupation, when the building became the seat of the German administration, the story goes that the order came to remove the statue of **Felix Mendelssohn**, a composer of Jewish descent. Workers who didn't know what he looked like picked the statue with the biggest nose — which turned out to be **Richard Wagner**, Hitler's favourite composer. The episode was immortalised in **Jiří Weil's** novel *Mendelssohn Is on the Roof*. The Mendelssohn statue was later restored to its place; see if you can find him.
+The balustrade along the roof is lined with statues of composers. During the Nazi occupation, when the building became the seat of the German administration, the story goes that the order came to remove the statue of **Felix Mendelssohn**, a composer of Jewish descent. Workers who didn't know what he looked like picked the statue with the biggest nose — which turned out to be **Richard Wagner**, Hitler's favorite composer. The episode was immortalized in **Jiří Weil's** novel *Mendelssohn Is on the Roof*. The Mendelssohn statue was later restored to its place; see if you can find him.
 
 ## Jan Palach Square
 

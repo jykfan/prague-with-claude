@@ -19,7 +19,7 @@ Built around **1270**, this is the oldest synagogue in Europe that is still used
 
 ### The name
 
-When it was built it was the community's "New" (or Great) synagogue. When even newer synagogues were built in the 16th century, it became the **Old-New**. A favourite legend offers another explanation: the Hebrew *al tnai* ("on condition") sounds like *alt-neu*, and the foundation stones are said to have been brought by angels from the Temple in Jerusalem, *on condition* they be returned when the Temple is rebuilt.
+When it was built it was the community's "New" (or Great) synagogue. When even newer synagogues were built in the 16th century, it became the **Old-New**. A favorite legend offers another explanation: the Hebrew *al tnai* ("on condition") sounds like *alt-neu*, and the foundation stones are said to have been brought by angels from the Temple in Jerusalem, *on condition* they be returned when the Temple is rebuilt.
 
 ### What to look for
 
